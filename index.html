@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EchoNet – Prototype</title>
+  <meta name="description" content="EchoNet prototype – personlig AI-agent + trådlagring (lokalt)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>EchoNet <span class="badge">Prototype</span></h1>
+    <div class="actions">
+      <button id="newThreadBtn" title="Ny tråd">＋ Ny tråd</button>
+      <button id="exportBtn" title="Eksporter alle tråder">Eksporter</button>
+      <label class="switch">
+        <input type="checkbox" id="agentToggle" checked>
+        <span>AI-agent</span>
+      </label>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Tråder">
+      <div class="sidebar-header">Tråder</div>
+      <ul id="threadList" class="thread-list"></ul>
+    </aside>
+
+    <section class="chat" aria-label="Samtale">
+      <div id="threadTitle" class="thread-title" contenteditable="true" spellcheck="false" aria-label="Trådtittel"></div>
+      <div class="thread-line" aria-hidden="true" id="threadLine"></div>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="composer" class="composer" autocomplete="off">
+        <input id="msgInput" type="text" placeholder="Skriv en melding …" aria-label="Melding">
+        <button id="sendBtn" type="submit" title="Send">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Lagret lokalt i nettleseren. Ingen server nødvendig. — v0.1</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
