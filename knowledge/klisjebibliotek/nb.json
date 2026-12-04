@@ -711,7 +711,9 @@
       "critical_analysis": "Den nærmeste løsningen er ikke nødvendigvis like god.",
       "cultural_hypothesis": "Vi verdsetter enkelhet og nærhet.",
       "alternative": "Sammenlign løsningene før du velger omveien.",
-      "variants": [],
+      "variants": [
+        "Gå over bekken etter vatn"
+      ],
       "origin": null,
       "sources": [
         {
@@ -755,7 +757,14 @@
       "alternative": "Beskriv hva som virker mistenkelig.",
       "variants": [],
       "origin": null,
-      "sources": [],
+      "sources": [
+        {
+          "title": "Bokmålsordboka – ugler i mosen",
+          "url": "https://ordbokene.no/bm/106078",
+          "supports": "meaning",
+          "checked_at": "2026-12-04"
+        }
+      ],
       "status": "utkast"
     },
     {
@@ -959,13 +968,20 @@
       "expression": "Rette baker for smed",
       "category": "metafor",
       "assessment": "metaforisk",
-      "meaning": "Holde feil person ansvarlig.",
+      "meaning": "La en uskyldig person bli straffet for en annens handling.",
       "critical_analysis": "Ansvar kan være delt, og skyld må undersøkes.",
       "cultural_hypothesis": "Vi verdsetter rettferdig ansvarsplassering.",
       "alternative": "Undersøk hvem som faktisk har ansvar.",
       "variants": [],
-      "origin": null,
-      "sources": [],
+      "origin": "Uttrykket viser til Johan Herman Wessels dikt «Smeden og bageren», publisert 1784, der en baker straffes i stedet for smeden.",
+      "sources": [
+        {
+          "title": "NAOB – rette, uttrykket rette baker for smed",
+          "url": "https://naob.no/ordbok/r%C3%A9tta",
+          "supports": "meaning, origin",
+          "checked_at": "2026-12-04"
+        }
+      ],
       "status": "utkast"
     },
     {
@@ -1012,7 +1028,7 @@
     },
     {
       "id": "kl-00072",
-      "expression": "Ta en spade for en spade",
+      "expression": "Kalle en spade for en spade",
       "category": "metafor",
       "assessment": "metaforisk",
       "meaning": "Snakke direkte og uten forskjønning.",
@@ -1021,7 +1037,14 @@
       "alternative": "Beskriv forholdet presist uten unødvendig omskriving.",
       "variants": [],
       "origin": null,
-      "sources": [],
+      "sources": [
+        {
+          "title": "Bokmålsordboka – kalle en spade for en spade",
+          "url": "https://ordbokene.no/nob/bm/105327",
+          "supports": "meaning",
+          "checked_at": "2026-12-04"
+        }
+      ],
       "status": "utkast"
     },
     {
